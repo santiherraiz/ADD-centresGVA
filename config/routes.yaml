@@ -1,0 +1,100 @@
+#index:
+#    path: /
+#    controller: App\Controller\DefaultController::index
+app_centres:
+  path: /centres
+  controller: App\Controller\CentreController::centres
+
+app_centre:
+  path: /centre/{id}
+  controller: App\Controller\CentreController::centre
+
+app_centre2:
+  path: /centre2/{id}
+  controller: App\Controller\CentreController::centre
+
+app_centre_new:
+  path: /centre-new
+  controller: App\Controller\CentreController::newCentre
+
+app_centre_update:
+  path: /centre-update/{id}
+  controller: App\Controller\CentreController::updateCentre
+
+app_centre_delete:
+  path: /centre-delete/{id}
+  controller: App\Controller\CentreController::deleteCentre
+
+app_cicles:
+  path: /cicles
+  controller: App\Controller\CicleController::cicles
+
+app_cicle:
+  path: /cicle/{id}
+  controller: App\Controller\CicleController::cicle
+
+app_cicle_new:
+  path: /cicle-new
+  controller: App\Controller\CicleController::newCicle
+
+app_cicle_update:
+  path: /cicle-update/{id}
+  controller: App\Controller\CicleController::updateCicle
+
+app_cicle_delete:
+  path: /cicle-delete/{id}
+  controller: App\Controller\CicleController::deleteCicle
+
+app_provincias:
+  path: /provincias
+  controller: App\Controller\ProvinciaController::provincias
+
+app_provincia:
+  path: /provincia/{id}
+  controller: App\Controller\ProvinciaController::provincia
+
+app_provincia_new:
+  path: /provincia-new
+  controller: App\Controller\ProvinciaController::newProvincia
+
+app_provincia_update:
+  path: /provincia-update/{id}
+  controller: App\Controller\ProvinciaController::updateProvincia
+
+app_provincia_delete:
+  path: /provincia-delete/{id}
+  controller: App\Controller\ProvinciaController::deleteProvincia
+
+app_centre_cicle:
+  path: /centre-cicle/{centre_id}/{cicle_id}
+  controller: App\Controller\CentreController::addCicleCentre
+
+app_regim:
+  path: /regim/{id}
+  controller: App\Controller\RegimController::regim
+
+app_regims:
+  path: /regims
+  controller: App\Controller\RegimController::regims
+
+app_regim_new:
+  path: /regim-new
+  controller: App\Controller\RegimController::newRegim
+
+app_regim_update:
+  path: /regim-update/{id}
+  controller: App\Controller\RegimController::updateRegim
+
+app_regim_delete:
+  path: /regim-delete/{id}
+  controller: App\Controller\RegimController::deleteRegim
+
+
+# CONSULTAS
+
+app_centre_provincia:
+  path: /centre-provincia
+  controller: App\Controller\CentreController::centresProvincia
+
+
+
